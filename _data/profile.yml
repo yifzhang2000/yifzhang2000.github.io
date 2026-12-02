@@ -52,6 +52,9 @@ interests:
 
 # icon: an emoji shown before the date (e.g. 📄 paper, 🎓 degree, 🏆 award, 🎤 talk).
 news:
+  - date: "2026.11"
+    icon: "📄"
+    body: "One paper accepted to AAAI 2027."
   - date: "2026.09"
     icon: "📄"
     body: "Two papers accepted to NeurIPS 2026."
