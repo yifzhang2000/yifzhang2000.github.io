@@ -72,6 +72,35 @@ news:
 # details: "accepted", "under review", or volume info once published.
 # Links (all optional): url_paper -> "Paper", url_pdf -> "PDF", url_abs -> "arXiv", url_code -> "Code".
 publications:
+  - year: "2027"
+    title: "Attention-Based Variational Framework for Joint and Individual Components Learning with Applications in Brain Network Analysis"
+    authors_html: "<span class=\"me\">Zhang, Y.</span>, Liu, M. and Zhang, Z."
+    venue: "AAAI Conference on Artificial Intelligence (AAAI)"
+    details: "accepted"
+    abstract: >
+      Brain organization is increasingly characterized through multiple
+      imaging modalities, most notably structural connectivity (SC) and
+      functional connectivity (FC). Integrating these inherently distinct
+      yet complementary data sources is essential for uncovering the
+      cross-modal patterns that drive behavioral phenotypes. However,
+      effective integration is hindered by the high dimensionality and
+      non-linearity of connectome data, complex non-linear SC–FC coupling,
+      and the challenge of disentangling shared information from
+      modality-specific variations. To address these issues, we propose
+      the Cross-Modal Joint-Individual Variational Network (CM-JIVNet), a
+      unified probabilistic framework designed to learn factorized latent
+      representations from paired SC–FC datasets. Our model utilizes a
+      multi-head attention fusion module to capture non-linear cross-modal
+      dependencies while isolating independent, modality-specific signals.
+      Validated on Human Connectome Project Young Adult (HCP-YA) data,
+      CM-JIVNet demonstrates superior performance in cross-modal
+      reconstruction and behavioral trait prediction. By effectively
+      disentangling joint and individual feature spaces, CM-JIVNet
+      provides a robust, interpretable, and scalable solution for
+      large-scale multimodal brain analysis.
+    url_pdf: "https://arxiv.org/pdf/2601.17073"
+    url_abs: "https://arxiv.org/abs/2601.17073"
+
   - year: "2026"
     title: "Orthogonal Sparse Subgraph Alignment for Structure-Function Coupling in Brain Networks"
     authors_html: "Gao, H., Ham, D., <span class=\"me\">Zhang, Y.</span>, Tian, X., Ding, S., Zhao, Y.* and Li, T.*"
@@ -96,36 +125,6 @@ publications:
     venue: "Biometrics"
     details: "82(4), ujag174"
     url_paper: "https://doi.org/10.1093/biomtc/ujag174"
-
-  - date: "2026.01"
-    title: "Attention-Based Variational Framework for Joint and Individual Components Learning with Applications in Brain Network Analysis"
-    authors_html: "<span class=\"me\">Zhang, Y.</span>, Liu, M. and Zhang, Z."
-    venue: "arXiv preprint"
-    arxiv_id: "2601.17073"
-    details: "under review"
-    abstract: >
-      Brain organization is increasingly characterized through multiple
-      imaging modalities, most notably structural connectivity (SC) and
-      functional connectivity (FC). Integrating these inherently distinct
-      yet complementary data sources is essential for uncovering the
-      cross-modal patterns that drive behavioral phenotypes. However,
-      effective integration is hindered by the high dimensionality and
-      non-linearity of connectome data, complex non-linear SC–FC coupling,
-      and the challenge of disentangling shared information from
-      modality-specific variations. To address these issues, we propose
-      the Cross-Modal Joint-Individual Variational Network (CM-JIVNet), a
-      unified probabilistic framework designed to learn factorized latent
-      representations from paired SC–FC datasets. Our model utilizes a
-      multi-head attention fusion module to capture non-linear cross-modal
-      dependencies while isolating independent, modality-specific signals.
-      Validated on Human Connectome Project Young Adult (HCP-YA) data,
-      CM-JIVNet demonstrates superior performance in cross-modal
-      reconstruction and behavioral trait prediction. By effectively
-      disentangling joint and individual feature spaces, CM-JIVNet
-      provides a robust, interpretable, and scalable solution for
-      large-scale multimodal brain analysis.
-    url_pdf: "https://arxiv.org/pdf/2601.17073"
-    url_abs: "https://arxiv.org/abs/2601.17073"
 
 honors:
   - date: "2024.07"
