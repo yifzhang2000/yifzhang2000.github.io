@@ -77,12 +77,18 @@ publications:
     authors_html: "Gao, H., Ham, D., <span class=\"me\">Zhang, Y.</span>, Tian, X., Ding, S., Zhao, Y.* and Li, T.*"
     venue: "Conference on Neural Information Processing Systems (NeurIPS)"
     details: "accepted"
+    url_abs: "https://arxiv.org/abs/2611.14663"
+    url_pdf: "https://arxiv.org/pdf/2611.14663"
+    url_code: "https://github.com/rampageoppa/OSSA"
 
   - year: "2026"
     title: "ELPAC: Endpoint-Anchored Latent Progression with Stage-Varying Multimodal Coordination"
     authors_html: "Ding, S., <span class=\"me\">Zhang, Y.</span>, Tian, X., Guo, Y. and Zhao, Y."
     venue: "Conference on Neural Information Processing Systems (NeurIPS)"
     details: "accepted"
+    url_abs: "https://arxiv.org/abs/2611.08541"
+    url_pdf: "https://arxiv.org/pdf/2611.08541"
+    url_code: "https://github.com/Naomi-Ding/ELPAC"
 
   - year: "2026"
     title: "A Bayesian deep learning framework for brain dynamic functional connectivity linked with cognition"
