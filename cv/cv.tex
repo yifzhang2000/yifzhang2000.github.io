@@ -5,10 +5,17 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{charter}
-\usepackage[margin=0.9in]{geometry}
+\usepackage[hmargin=0.8in,vmargin=0.7in]{geometry}
 \usepackage{microtype}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
+
+\makeatletter
+% Start a new page if less than #1 of space is left (same logic as needspace.sty).
+\newcommand{\needspace}[1]{\par\penalty-100\begingroup
+  \setlength{\dimen@}{#1}\dimen@ii\pagegoal\advance\dimen@ii-\pagetotal
+  \ifdim\dimen@>\dimen@ii\ifdim\dimen@ii>\z@\vfil\fi\penalty-\@M\fi\endgroup}
+\makeatother
 \hypersetup{pdftitle={Yifei Zhang - Curriculum Vitae}, pdfauthor={Yifei Zhang}}
 
 \pagestyle{empty}
@@ -19,9 +26,9 @@
 
 % Section heading: small caps with a rule underneath.
 \newcommand{\cvsection}[1]{%
-  \vspace{14pt}%
+  \vspace{9pt}%
   {\large\scshape #1}\par
-  \vspace{-4pt}\rule{\linewidth}{0.5pt}\par
+  \nobreak\vspace{2pt}\hrule height 0.5pt\nobreak
   \vspace{4pt}}
 
 % \cventry{left (bold)}{right (dates)}{second line}
@@ -37,7 +44,7 @@
 
 \newcommand{\me}{\textbf{Zhang, Y.}}
 
-\setlist[enumerate]{leftmargin=1.6em, itemsep=5pt, topsep=2pt}
+\setlist[enumerate]{leftmargin=1.6em, itemsep=3pt, topsep=2pt}
 \setlist[itemize]{leftmargin=1.2em, itemsep=2pt, topsep=2pt}
 
 \begin{document}
@@ -74,7 +81,7 @@ multimodal neuroimaging, and brain connectomics.
 % ---------------------------------------------------------------- publications
 \cvsection{Publications}
 
-\begin{enumerate}
+\begin{enumerate}[label={[\arabic*]}, leftmargin=2em]
   \item \me, Liu, M. and Zhang, Z. (2027).
     Attention-based variational framework for joint and individual components learning
     with applications in brain network analysis.
@@ -101,28 +108,43 @@ multimodal neuroimaging, and brain connectomics.
 % ---------------------------------------------------------------- research
 \cvsection{Research Experience}
 
-\cventry{Ph.D. Research, Yale University}{2025 -- present}
-  {Advisor: Prof.\ Yize Zhao. Deep generative models and statistical learning for multimodal
-   neuroimaging, brain connectomics, and disease progression.}
-
-\cventry{M.S. Research, University of North Carolina at Chapel Hill}{2023 -- 2025}{}
+\cventry{Ph.D. Research, Yale University}{2025 -- present}{Advisor: Prof.\ Yize Zhao}
 \vspace{-3pt}
 \begin{itemize}
-  \item \textit{Multimodal disentangled network VAE} (with Prof.\ Meimei Liu and Prof.\ Zhengwu Zhang), 2024 -- 2025.
-    Graph variational autoencoders that separate shared and modality-specific components of
-    structural and functional connectivity and predict traits from connectomes.
-  \item \textit{Surface-based connectivity integration (SBCI) for the Human Connectome Project}
-    (with Prof.\ Zhengwu Zhang), 2024 -- 2025.
-    Preprocessed HCP-Aging and HCP-Development diffusion MRI, T1, and resting-state fMRI
-    (FSL, MRtrix3) and extended the SBCI pipeline to generate connectivity under multiple atlases.
-  \item \textit{EPIC: Prediction of Child Behavior Checklist scores}
-    (with Prof.\ Guorong Wu and Prof.\ Zhengwu Zhang), Summer 2024.
-    Combined connectome features (node2vec, JIVE) with XGBoost and Shapley-value feature
-    selection to predict CBCL labels in the ABCD study.
-  \item \textit{Structural connectomes for trait prediction in adolescents}
-    (with Prof.\ Zhengwu Zhang), Spring 2024.
-    Compared PCA-based SVM, logistic regression, and stacking models for predicting traits
-    such as BMI from structural connectomes.
+  \item \textit{CALIPER}.
+    Led development of a single-visit Alzheimer's disease staging model comparing expected change in
+    amyloid PET, tau PET, and structural MRI; tested its predictions on ADNI follow-up scans.
+  \item \textit{RelationFlow: norms}.
+    Estimated age- and sex-specific cortical thickness--tract FA relationships in five cohorts; tested for
+    group deviations in 900 UK Biobank participants with cerebrovascular disease.
+  \item \textit{RelationFlow: trajectories}.
+    Developing methods that compare individual tissue change with that expected over the same age interval
+    and track how atypical each visit's thickness--FA combination is.
+  \item \textit{ELPAC} [3].
+    Contributed to a Bayesian latent-progression model inferring Alzheimer's disease stage, subtype, and
+    stage-varying associations among imaging, plasma, and cognition (ADNI, NACC/SCAN).
+  \item \textit{Collaborations} [2, 4].
+    Co-authored papers on aligning structural subgraphs with functional connectivity in ABCD and on
+    Bayesian deep learning linking dynamic functional connectivity to cognition.
+\end{itemize}
+
+\needspace{6\baselineskip}
+\cventry{M.S. Research, University of North Carolina at Chapel Hill}{2023 -- 2025}
+  {Advisor: Prof.\ Zhengwu Zhang. Co-supervisors: Prof.\ Meimei Liu (CM-JIVNet), Prof.\ Guorong Wu (EPIC)}
+\vspace{-3pt}
+\begin{itemize}
+  \item \textit{CM-JIVNet} [1].
+    Developed an attention-based VAE separating joint and modality-specific components of structural and
+    functional connectivity; evaluated reconstruction and trait prediction on HCP-YA.
+  \item \textit{SBCI}.
+    Preprocessed HCP-Aging and HCP-Development diffusion MRI, T1, and resting-state fMRI to build
+    connectomes; extended the surface-based connectivity integration pipeline to multiple atlases.
+  \item \textit{EPIC}.
+    Classified Child Behavior Checklist labels in ABCD with XGBoost on node2vec embeddings and JIVE
+    components of structural and functional connectomes; selected features with Shapley values.
+  \item \textit{Adolescent trait prediction}.
+    Compared PCA-based SVM, logistic regression, and stacking models; found that adding structural
+    connectomes improved prediction of BMI but not of sleep duration.
 \end{itemize}
 
 % ---------------------------------------------------------------- talks
