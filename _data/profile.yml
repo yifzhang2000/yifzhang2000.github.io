@@ -79,7 +79,7 @@ news:
 # Links (all optional): url_paper -> "Paper", url_pdf -> "PDF", url_abs -> "arXiv", url_code -> "Code".
 publications:
   - year: "2027"
-    title: "Attention-Based Variational Framework for Joint and Individual Components Learning with Applications in Brain Network Analysis"
+    title: "CM-JIVNet: Attention-Based Variational Joint-Individual Learning for Multilayer Brain Networks"
     authors_html: "<span class=\"me\">Zhang, Y.</span>, Liu, M. and Zhang, Z."
     venue: "AAAI Conference on Artificial Intelligence (AAAI)"
     details: "accepted"
