@@ -54,7 +54,7 @@ interests:
 news:
   - date: "2026.12"
     icon: "📄"
-    body: "One paper accepted to ICLR 2027."
+    body: "<a href=\"https://openreview.net/forum?id=dUPhKzzejI\">CALIPER</a> accepted to ICLR 2027."
   - date: "2026.12"
     icon: "📄"
     body: "One paper accepted to AAAI 2027."
@@ -78,6 +78,42 @@ news:
 # details: "accepted", "under review", or volume info once published.
 # Links (all optional): url_paper -> "Paper", url_pdf -> "PDF", url_abs -> "arXiv", url_code -> "Code".
 publications:
+  - year: "2027"
+    title: "CALIPER: Multimodal Disease Staging and Velocity Estimation from Clinical Snapshots"
+    authors_html: "<span class=\"me\">Zhang, Y.</span>, Ding, S., Guo, Y., Tian, X., Gu, Z., Gao, S. and Zhao, Y."
+    venue: "International Conference on Learning Representations (ICLR)"
+    details: "accepted"
+    abstract: >
+      Multimodal disease progression is often observed through sparse clinical
+      snapshots rather than dense trajectories. Alzheimer's disease provides a
+      canonical case, with amyloid (A), tau (T), and neurodegeneration (N)
+      biomarkers measured irregularly and incompletely. Individuals at the same
+      disease time may exhibit different modality-specific stages and velocities:
+      a modality that is further advanced need not be changing faster. Comparing
+      these changes also requires accounting for state-dependent response
+      sensitivity and residual variation.
+      We introduce CALIPER, a generative framework for modality-specific
+      staging and Fisher-calibrated population-velocity readouts from incomplete
+      multimodal snapshots. An anchored observation model learns a shared disease
+      clock, modality-specific stage offsets, and heteroscedastic emissions.
+      A reverse Schrödinger bridge constructs endpoint-conditioned population
+      currents and regime responsibilities from pseudo-ordered snapshots.
+      Differentiating modality-stage maps along these currents yields model-implied
+      local velocities, calibrated using the mean-response component of Fisher
+      information.
+      In model-matched simulations, CALIPER recovers modality-stage ordering
+      and relative calibrated speeds; matched ablations show higher mean
+      relative-speed correlation and leading-modality accuracy with local Fisher
+      scaling than with fixed or omitted scales. In ADNI and SCAN-linked NACC
+      development data, the clock captures clinical severity, and imaging-and-age
+      regime assignments achieve higher mean anchor-recovery accuracy than a
+      same-anchor logistic reference. Matched ADNI follow-up comparisons show
+      ordering gains over uncalibrated stage speed in two of three modality pairs.
+      CALIPER separates disease position from locally standardized change,
+      enabling comparison of heterogeneous multimodal profiles at the same disease time.
+    url_paper: "https://openreview.net/forum?id=dUPhKzzejI"
+    url_pdf: "https://openreview.net/pdf?id=dUPhKzzejI"
+
   - year: "2027"
     title: "CM-JIVNet: Attention-Based Variational Joint-Individual Learning for Multilayer Brain Networks"
     authors_html: "<span class=\"me\">Zhang, Y.</span>, Liu, M. and Zhang, Z."
